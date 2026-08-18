@@ -1,0 +1,6 @@
+{
+  "name": "Employee Management System",
+  "description": "Intelligent Employee Attendance, Payroll, and Performance Management System with C++ OOP architecture dashboard and clean service layer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
